@@ -1,0 +1,14 @@
+pycreate_init()
+
+set_script("src/main.py")
+
+set_onefile(True)
+
+set_name("cons")
+
+build()
+
+# Don't touch anything below:
+
+
+#baseofa:QWxla3NhbmRlciBTYXBpZWhh
