@@ -9,7 +9,7 @@ def get_prefix(file):
 
     if ext in [".py", ".lua", ".pym", ".py0", ".ogpy"]:
         return "#baseofa:"
-    elif ext in [".asm", ".s"]:
+    elif ext in [".asm", ".s", ".lnasm64", ".lnasm32", ".wnasm64", ".wnasm32"]:
         return ";baseofa:"
     elif ext in [".c", ".cpp", ".hc", ".h",
                  ".hpp", ".hh", ".m", ".mpp", 
